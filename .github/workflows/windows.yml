@@ -16,3 +16,17 @@ jobs:
          echo Hello > data.txt
          type data.txt
          echo How are you. >> data.txt
+
+
+linux-Test:
+         runs-on:ubuntu-latest
+
+
+
+         steps:
+          -name:linux Demo Output
+          run: |
+           echo Output
+
+
+  
