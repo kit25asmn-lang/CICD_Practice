@@ -1,32 +1,31 @@
+
 name: windows CI
 
 on:
+  push:
 
-   push:
 jobs:
-   FileHandling:
-      runs-on: windows-latest
-    
+  FileHandling:
+    runs-on: windows-latest
     steps:
-     - name: File Handling Demo
-       shell: cmd
-       run: |
-         echo Hello, Wold!
-         echo. data.txt
-         echo Hello > data.txt
-         type data.txt
-         echo How are you. >> data.txt
+      - name: File Handling Demo
+        shell: cmd
+        run: |
+          echo Hello, World!
+          echo. > data.txt
+          echo Hello > data.txt
+          type data.txt
+          echo How are you. >> data.txt
 
-
-linux-Test:
-         runs-on:ubuntu-latest
-
-
-
-         steps:
-          -name:linux Demo Output
-          run: |
-           echo Output
-
+  linux-Test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Linux Demo Output
+        run: |
+          echo Output
+          echo. > data.txt
+          echo Hello > data.txt
+          type data.txt
+          echo How are you. >> data.txt
 
   
