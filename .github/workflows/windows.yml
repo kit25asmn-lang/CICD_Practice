@@ -1,4 +1,3 @@
-
 name: windows CI
 
 on:
@@ -23,9 +22,21 @@ jobs:
       - name: Linux Demo Output
         run: |
           echo Output
+          echo Hello, World!
           echo. > data.txt
           echo Hello > data.txt
           type data.txt
           echo How are you. >> data.txt
 
-  
+  Task:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run Task
+        run: |
+          echo Running task...
+          echo Hello, World!
+          echo. > data.txt
+          echo Hello > data.txt
+          type data.txt
+          echo How are you. >> data.txt
+
